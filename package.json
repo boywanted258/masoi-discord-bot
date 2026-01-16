@@ -1,0 +1,27 @@
+{
+  "name": "masoi-bot-nodejs",
+  "version": "1.0.0",
+  "description": "Bot Ma Sói Node.js",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "ma-soi",
+    "werewolf"
+  ],
+  "author": "Win",
+  "license": "ISC",
+  "dependencies": {
+    "@discordjs/rest": "^2.3.0",
+    "string-similarity": "^4.0.4",
+    "discord-api-types": "^0.37.92",
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.4.1"
+  }
+}
